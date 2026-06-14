@@ -1,0 +1,10 @@
+title       = "whogho"
+baseURL     = "https://whogho-cli.tamnd.com/"
+description = "A CLI for the WHO Global Health Observatory (GHO) OData API."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/whogho-cli"
